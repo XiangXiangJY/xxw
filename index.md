@@ -6,6 +6,7 @@ layout: homepage
 I am a Postdoctoral Research Associate in the Department of Mathematics at the University of Georgia, working with Prof. [Guo-Wei Wei](https://users.math.msu.edu/users/weig/). I previously spent a year in Prof. Wei's group as a Research Associate at Michigan State University. My research focuses on mathematical AI for data science, developing mathematical and computational tools — drawing on differential geometry, topology, and matrix analysis — to make sense of complex, high-dimensional data in biology and imaging, from single-cell genomics to viral classification. I completed my Ph.D. in Mathematics at the University of Nevada, Reno.
 
 ## News
+- **[Dec 2026]** Paper with T.Y. Tam, *Geometric Properties and Distance Inequalities on Grassmannians*, accepted in Linear and Multilinear Algebra.
 - **[Dec 2026]** New preprint on quantum algorithms for data analysis: [A Quantum-Accelerated Grassmannian Framework for Data Analysis](https://arxiv.org/abs/2612.42182) (arXiv:2612.42182).
 - **[Sep 2026]** Received the [2026 Phi Kappa Phi Love of Learning Award](https://phikappaphi.meritpages.com/stories/Xiang-Xiang-Wang-Receives-2026-Phi-Kappa-Phi-Love-of-Learning-Award/200728593).
 - **[May 2026]** Featured in Nevada Today: [Math alumna advances mathematical methods at Michigan State University](https://www.unr.edu/nevada-today/news/2026/alumna-xiang-xiang-wang)
@@ -82,9 +83,9 @@ I am a Postdoctoral Research Associate in the Department of Mathematics at the U
 - X.X. Wang, G.W. Wei, GrassTop: Grassmannian k-mer Topology for Viral Classification and Phylogenetic Analysis. Submitted to Theory in Biosciences, 2026. Preprint available on [arXiv:2609.13341](https://arxiv.org/abs/2609.13341).
 - X.X. Wang, S. Cottrell, G.W. Wei, Data-Adaptive Grassmann Manifold Representations for Spatial Transcriptomics Alignment. Submitted to SIAM Journal on Applied Mathematics, 2026. Preprint available on [arXiv:2609.12805](https://arxiv.org/abs/2609.12805).
 - S. Cottrell, X.X. Wang, G.W. Wei, A Review of Geometric, Topological, and Spectral Approaches in Single-Cell Data Analysis. Submitted to Current Opinion in Systems Biology, 2026.
-- T.Y. Tam, X.X. Wang, Geometric Means and Their Properties of Grassmannians. Preprint available on [arXiv:2412.15161](https://arxiv.org/abs/2412.15161), 2025.
 
 ### Published and Accepted
+- T.Y. Tam, X.X. Wang, Geometric Properties and Distance Inequalities on Grassmannians, Linear and Multilinear Algebra, accepted for publication, 2026. [arXiv:2412.15161](https://arxiv.org/abs/2412.15161).
 - X.X. Wang, G.W. Wei, A Hierarchical Sheaf Spectral Embedding Framework for Single-Cell RNA-seq Analysis, SIAM Journal on Life Sciences, accepted for publication, 2026. [arXiv:2603.26858](https://arxiv.org/abs/2603.26858).
 - X.X. Wang, G.W. Wei, Multi-dimensional Persistent Sheaf Laplacians for Image Analysis, Foundations of Data Science, Early Access, 2026. [DOI: 10.3934/fods.2026024](https://doi.org/10.3934/fods.2026024).
 - X.X. Wang, S. Cottrell, G.-W. Wei, Multiscale Grassmann Manifolds for Single-Cell RNA-seq Data Analysis, Machine Learning: Science and Technology, 7 (2026), 3 (20 pages).
