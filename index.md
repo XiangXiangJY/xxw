@@ -6,6 +6,7 @@ layout: homepage
 I am a Postdoctoral Research Associate in the Department of Mathematics at the University of Georgia, working with Prof. [Guo-Wei Wei](https://users.math.msu.edu/users/weig/). I previously spent a year in Prof. Wei's group as a Research Associate at Michigan State University. My research focuses on mathematical AI for data science, developing mathematical and computational tools — drawing on differential geometry, topology, and matrix analysis — to make sense of complex, high-dimensional data in biology and imaging, from single-cell genomics to viral classification. I completed my Ph.D. in Mathematics at the University of Nevada, Reno.
 
 ## News
+- **[Dec 2026]** New preprint on quantum algorithms for data analysis: [A Quantum-Accelerated Grassmannian Framework for Data Analysis](https://arxiv.org/abs/2612.42182) (arXiv:2612.42182).
 - **[Sep 2026]** Received the [2026 Phi Kappa Phi Love of Learning Award](https://phikappaphi.meritpages.com/stories/Xiang-Xiang-Wang-Receives-2026-Phi-Kappa-Phi-Love-of-Learning-Award/200728593).
 - **[May 2026]** Featured in Nevada Today: [Math alumna advances mathematical methods at Michigan State University](https://www.unr.edu/nevada-today/news/2026/alumna-xiang-xiang-wang)
 
@@ -16,6 +17,7 @@ I am a Postdoctoral Research Associate in the Department of Mathematics at the U
 ## Research Interests
 
 - Topological and Geometric Data Analysis
+- Quantum Computing: Quantum Algorithms for Data Analysis
 - Grassmannian and Riemannian Geometry
 - Matrix and Quaternion Matrix Analysis
 - Mathematical AI and Data Science
@@ -23,7 +25,7 @@ I am a Postdoctoral Research Associate in the Department of Mathematics at the U
 
 ## Research Experience
 
-- **Postdoc Research Associate, University of Georgia**, 2026-present (Advisor: Guo-Wei Wei) — I develop mathematical AI methods for data science by integrating geometric and topological representations with machine learning. My research uses Grassmannian geometry and topological data analysis to capture structure in high-dimensional biological data. Recent projects include GrassTop for viral classification and phylogenetic analysis and data-adaptive Grassmann manifold representations for spatial transcriptomics alignment.
+- **Postdoc Research Associate, University of Georgia**, 2026-present (Advisor: Guo-Wei Wei) — I develop mathematical AI methods for data science by integrating geometric and topological representations with machine learning. My research uses Grassmannian geometry and topological data analysis to capture structure in high-dimensional biological data. Recent projects include GrassTop for viral classification and phylogenetic analysis and data-adaptive Grassmann manifold representations for spatial transcriptomics alignment. I have also started research in quantum computing, together with a quantum computing lab at Penn State. Our first paper, [QuantumGrassTop](https://arxiv.org/abs/2612.42182), is a hybrid framework that gives the many sparse eigenvalue problems behind Grassmannian representations to a quantum algorithm and keeps all other steps classical. On 16,353 viral genomes, an ideal classical simulation of a quantum algorithm based on singular value transformation reaches the accuracy the classification needs and leaves the classification essentially unchanged.
 - **Research Associate, Michigan State University**, 2025-2026 (Advisor: Guo-Wei Wei) — Developed geometric, topological, and spectral methods for biological and imaging data analysis, including Grassmann manifold models and sheaf-based methods.
 - **Ph.D. Student in Mathematics, University of Nevada, Reno**, 2021-2025 (Advisor: Tin-Yau Tam) — Investigated Grassmannian geometry and quaternion matrix methods for data representation, with applications to image and video analysis.
 - **Statistical Analyst, Provost Office of University of Nevada, Reno**, June 2023-August 2023 — Designed data processing workflows for the Co-Requisite Assessment Program.
@@ -76,6 +78,7 @@ I am a Postdoctoral Research Associate in the Department of Mathematics at the U
 ## Publications
 
 ### Preprints and Manuscripts
+- X.X. Wang, H.C. Wu, X. Li, G.W. Wei, A Quantum-Accelerated Grassmannian Framework for Data Analysis. Submitted, 2026. Preprint available on [arXiv:2612.42182](https://arxiv.org/abs/2612.42182).
 - X.X. Wang, G.W. Wei, GrassTop: Grassmannian k-mer Topology for Viral Classification and Phylogenetic Analysis. Submitted to Theory in Biosciences, 2026. Preprint available on [arXiv:2609.13341](https://arxiv.org/abs/2609.13341).
 - X.X. Wang, S. Cottrell, G.W. Wei, Data-Adaptive Grassmann Manifold Representations for Spatial Transcriptomics Alignment. Submitted to SIAM Journal on Applied Mathematics, 2026. Preprint available on [arXiv:2609.12805](https://arxiv.org/abs/2609.12805).
 - S. Cottrell, X.X. Wang, G.W. Wei, A Review of Geometric, Topological, and Spectral Approaches in Single-Cell Data Analysis. Submitted to Current Opinion in Systems Biology, 2026.
